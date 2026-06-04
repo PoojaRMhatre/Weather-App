@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WeatherSphere</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="default">
+
+<div class="stars"></div>
+<div class="moon"></div>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<header>
+
+<h1>
+<i class="fa-solid fa-cloud-sun"></i>
+WeatherSphere
+</h1>
+
+<div class="header-buttons">
+
+<button id="locationBtn">
+📍
+</button>
+
+<button id="themeBtn">
+🌙
+</button>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<h2>Weather Around The World</h2>
+
+<p>
+Real-time weather forecasts with
+beautiful dynamic environments.
+</p>
+
+<div class="search-box">
+
+<input
+type="text"
+id="cityInput"
+placeholder="Search city or use microphone">
+
+<button onclick="startVoiceSearch()">
+🎤
+</button>
+
+<button onclick="getWeather()">
+Search
+</button>
+
+</div>
+
+</section>
+
+<div id="weatherContainer">
+
+<div class="welcome-card glass">
+
+<h2>🌤 Welcome</h2>
+
+<p>
+Search for a city to explore weather
+conditions, forecasts, humidity,
+wind speed, pressure and more.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
